@@ -19,7 +19,15 @@ int main(void)
     int ledState = 0;
 
     while(1)
-    {
+    { 
+
+
+    GPIO_ResetBits(GPIOA, GPIO_Pin_0 | GPIO_Pin_1 | GPIO_Pin_2 | GPIO_Pin_3 | GPIO_Pin_4);  
+
+
+    
+
+
         if (!GPIO_ReadInputDataBit(GPIOB, GPIO_Pin_0)) 
         {
             GPIO_SetBits(GPIOA, GPIO_Pin_0); 
