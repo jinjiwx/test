@@ -26,7 +26,7 @@ int main(void)
 
 
     
-
+//327489237423
 
         if (!GPIO_ReadInputDataBit(GPIOB, GPIO_Pin_0)) 
         {
